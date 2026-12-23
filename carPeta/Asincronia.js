@@ -93,4 +93,7 @@ async function ejecutar() {
 }
 ejecutar();
 
+// Falta cambiar la promise de arriba por func, ya q asinc trabja con promise pero pide una func
+//func (){ 
+//promise......}
 
